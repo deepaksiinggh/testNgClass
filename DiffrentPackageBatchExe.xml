@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="batchExecution.HomePage"/>
+      <class name="batchExecution.LogIn"/>
+      <class name="batchExecution2.Computer"/>
+        <class name="batchExecution.Books"/>
+      <class name="batchExecution2.Electronics"/>
+      <class name="batchExecution2.Apparel"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
